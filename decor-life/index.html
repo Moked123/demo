@@ -143,7 +143,7 @@ window.SITE_CONFIG = Object.freeze({
       const page=match&&pages.includes(match[1])?match[1]:'index',section=match&&match[2];
       qa('.standalone-view').forEach(v=>v.hidden=v.dataset.route!==page);
       qa('.nav-links a[data-page]').forEach(a=>a.setAttribute('aria-current',a.dataset.page===page?'page':'false'));
-      document.title=(pageTitles[page]||'Decor life — demo')+' | Decor life';
+      document.title=(pageTitles[page]||'Decor life — demo');
       const target=section?q('#'+CSS.escape(section),q('[data-route="'+page+'"]')):null;
       if(target)target.scrollIntoView({behavior:'auto',block:'start'});else window.scrollTo(0,0);
     }
